@@ -12,6 +12,6 @@
   },
   "dependencies": {
     "bootstrap": ">=5.3.7",
-    "sass": "^1.x"
+    "sass": "^2.0.0"
   }
 }
