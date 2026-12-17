@@ -177,9 +177,9 @@
             },
             "Top of Ilmenau 2": {
                 "ref": "TOI2",
-                "status": "ACTIVE",
-                "message": "",
-                "last_checkup": "2026-09-01"
+                "status": "WARNING",
+                "message": "Sturmschaden kurz vorm Hermannstein",
+                "last_checkup": "2026-12-16"
             }
         },
         "Lindenberg": {
