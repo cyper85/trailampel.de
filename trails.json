@@ -49,6 +49,10 @@
                 "status": "ACTIVE",
                 "last_checkup": "2026-07-01"
             },
+            "Heidelbeere": {
+                "status": "ACTIVE",
+                "last_checkup": "2026-12-16"
+            },
             "Leiter": {
                 "status": "ACTIVE",
                 "last_checkup": "2026-10-14"
