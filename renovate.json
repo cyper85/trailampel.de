@@ -2,5 +2,12 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "Sass 2 ist noch nicht mit Bootstrap kompatibel, daher vorerst nur Updates innerhalb von 1.x",
+      "matchPackageNames": ["sass"],
+      "allowedVersions": "<2.0.0"
+    }
   ]
 }
